@@ -1,0 +1,11 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Sentinel AI • Invoice review</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:4%;font:16px/1.55 Arial;background:#0c1721;color:#ecf3f7}nav,header,section{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav{border-bottom:1px solid #354451;padding-bottom:22px}b,a,small{color:#68e4c3}small,nav{font: bold 13px monospace;letter-spacing:1px}h1{font-size:clamp(34px,5vw,60px);letter-spacing:-2px;margin:30px 0 0}p{color:#b5c5d2;margin:8px 0 20px}button,label{cursor:pointer;background:#72e6c2;color:#10232a;border:none;border-radius:7px;padding:12px 16px;font-weight:bold;font-size:14px}button:hover,label:hover{background:white}section{margin:26px 0}article,aside,details{background:#142532;padding:20px;border:1px solid #304351;border-radius:12px}article{flex:1;min-width:155px}strong{display:block;font-size:32px}main{display:grid;grid-template-columns:2fr 1fr;gap:20px}details{margin-bottom:10px;animation:show .4s}summary{cursor:pointer;color:#ffce89}aside{align-self:start}i{display:block;height:6px;background:#6ce2bd;margin:12px 0;border-radius:4px}a{margin-right:20px}footer{margin:26px 0} @keyframes show{from{transform:translateY(7px);opacity:.2}}@media(max-width:750px){main{display:block}article{padding:10px}}
+</style>
+<nav><span>◈ &nbsp; SENTINEL <b>AI</b></span>LOCAL ANALYSIS &nbsp; / &nbsp; USD</nav>
+<header><div><h1>Invoice review</h1><p>Trace unusual charges back to individual ledger rows.</p></div><label>Import CSV<input hidden type=file id=file accept=".csv"></label></header>
+<button id=run>Run sample analysis</button> &nbsp; <a href="sample.csv">Sample CSV</a><a href="README.md">Method</a><a href="demo.mp4">Walkthrough</a>
+<p id=statusText role=status>Ready • Synthetic ledger available. Files stay in this tab.</p>
+<section id=metrics></section><main><div id=cases></div><aside id=trace>Waiting for input</aside></main>
+<footer><button id=save disabled>Export review log ↓</button> <p>Flags are leads for human review. No payments are changed.</p></footer>
+<script src="engine.js"></script>
